@@ -1,0 +1,6 @@
+{
+  "versionCode": 8,
+  "versionName": "2.6",
+  "apk": "https://github.com/rocco92rc-png/ytmp3-dist/releases/download/app/YtMp3-universale.apk",
+  "notes": "Auto-update via release asset + updater con URL assoluto (v2.6)"
+}
